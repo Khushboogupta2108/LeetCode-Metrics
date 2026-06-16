@@ -1,17 +1,20 @@
-# LeetCode Code Metrics
+# LeetCode Metrics
 
-A lightweight web application built with HTML, CSS, and JavaScript to analyze and visualize metrics for LeetCode solutions.
+A web application built with HTML, CSS, and JavaScript that helps users analyze LeetCode statistics and track coding progress through an intuitive interface.
 
-## Features
-- Clean and responsive user interface
-- Displays code-related metrics and statistics
-- Helps track coding performance and solution quality
-- Fast and easy to use in the browser
+## Live Demo
+https://khushboogupta2108.github.io/LeetCode-Metrics/
+
+## GitHub Repository
+https://github.com/Khushboogupta2108/LeetCode-Metrics
 
 ## Tech Stack
 - HTML
 - CSS
 - JavaScript
 
-## Goal
-To provide developers with insights into their LeetCode solutions and help them monitor their coding progress through meaningful metrics.
+## Features
+- Search LeetCode profiles
+- View coding statistics
+- Interactive and responsive UI
+- Easy-to-use dashboard for tracking progress
